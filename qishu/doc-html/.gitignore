@@ -1,0 +1,6 @@
+# 生成物：build.py 每次覆盖写入，体积随快照增长，不纳入版本库。
+index.html
+.history-cache.gz
+__pycache__/
+preview-*.png
+verification*.json
